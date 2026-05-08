@@ -13,7 +13,7 @@ function Teams() {
         <div class="h-full flex flex-col items-center text-center">
           <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4" src="/Team1.jpeg"/>
           <div class="w-full">
-            <h2 class="title-font font-medium text-lg text-gray-900">Muhammad Abdullah</h2>
+            <h2 class="title-font font-medium text-lg text-gray-100">Muhammad Abdullah</h2>
             <h3 class="text-gray-500 mb-3">UI Developer</h3>
             <p class="mb-4">Specialist in crafting responsive layouts and interactive user interfaces using React.</p>
             <span class="inline-flex">
@@ -40,7 +40,7 @@ function Teams() {
         <div class="h-full flex flex-col items-center text-center">
           <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4" src="/Team2.jpeg"/>
           <div class="w-full">
-            <h2 class="title-font font-medium text-lg text-gray-900">Fahad Ali</h2>
+            <h2 class="title-font font-medium text-lg text-gray-100">Fahad Ali</h2>
             <h3 class="text-gray-500 mb-3">Junior Web Developer</h3>
             <p class="mb-4">A dedicated learner focusing on modern web standards and assisting in building clean, functional user interfaces.</p>
             <span class="inline-flex">
@@ -67,7 +67,7 @@ function Teams() {
         <div class="h-full flex flex-col items-center text-center">
           <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4" src="/Team3.jpeg"/>
           <div class="w-full">
-            <h2 class="title-font font-medium text-lg text-gray-900">Samiullah Khayat</h2>
+            <h2 class="title-font font-medium text-lg text-gray-100">Samiullah Khayat</h2>
             <h3 class="text-gray-500 mb-3">JavaScript Architec</h3>
             <p class="mb-4">Expert in logic building and modern JavaScript frameworks to power dynamic web apps.</p>
             <span class="inline-flex">
@@ -94,7 +94,7 @@ function Teams() {
         <div class="h-full flex flex-col items-center text-center">
           <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4" src="/Team4.jpeg"/>
           <div class="w-full">
-            <h2 class="title-font font-medium text-lg text-gray-900">Mirza Eesa</h2>
+            <h2 class="title-font font-medium text-lg text-gray-100">Mirza Eesa</h2>
             <h3 class="text-gray-500 mb-3">UI/UX Developer</h3>
             <p class="mb-4">Focused on creating aesthetic designs and ensuring a seamless user journey across platforms.</p>
             <span class="inline-flex">
